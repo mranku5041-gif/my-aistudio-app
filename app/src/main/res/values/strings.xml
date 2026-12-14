@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">ChromaPulse</string>
+    <string name="nav_panel">Panel</string>
+    <string name="nav_matrix">Matrix</string>
+    <string name="nav_ai">Gemini AI</string>
+    <string name="nav_history">History</string>
+
+    <string name="ai_title">Gemini AI Analyst</string>
+    <string name="ai_subtitle">Powered by Firebase AI Logic • Sequence &amp; Strategy Coach</string>
+    <string name="ai_analyze_button">Analyze Sequence</string>
+    <string name="ai_analyzing">Analyzing pattern telemetry…</string>
+    <string name="ai_ask_cta">Ask Gemini AI</string>
+    <string name="ai_chat_placeholder">Ask about streaks, Markov odds, or unit sizing…</string>
+    <string name="ai_send_description">Send message to Gemini</string>
+    <string name="ai_clear_chat">Clear Chat</string>
+    <string name="ai_empty_brief_hint">Tap Analyze Sequence to get a structured Gemini breakdown of your recent rounds and risk profile.</string>
+
+    <string name="simulator_badge">SIMULATOR MODE • LOCAL ANALYTICS</string>
+    <string name="simulator_info_title">Probability Simulator &amp; Pattern Lab</string>
+    <string name="simulator_info_body">ChromaPulse runs entirely offline using Markov transition matrices, streak-reversal weighting, and rolling frequency models on your logged or simulated sequences. Credits are virtual practice points for testing strategies—no real-money wagering or external server connection is involved.</string>
+    <string name="action_got_it">Got it</string>
+
+    <string name="label_period">PERIOD</string>
+    <string name="label_next_signal">PROJECTED SIGNAL</string>
+    <string name="label_confidence">CONFIDENCE</string>
+    <string name="label_violet_alert">+ Violet Hedge</string>
+    <string name="label_top_digits">Top Digits</string>
+    <string name="label_strategy_engine">Strategy Engine</string>
+    <string name="label_practice_bankroll">Practice Credits</string>
+    <string name="label_stake">Unit</string>
+    <string name="action_simulate_one">Simulate 1x</string>
+    <string name="action_simulate_ten">Run 10x</string>
+    <string name="label_log_outcome">Log Observed Digit (0–9)</string>
+    <string name="label_recent_tape">Recent Outcome Tape</string>
+    <string name="empty_tape_hint">Tap a digit below or run a simulation to calibrate the signal engine.</string>
+
+    <string name="matrix_title">Pattern Matrix</string>
+    <string name="matrix_bead_plate">Bead Plate Roadmap</string>
+    <string name="matrix_color_split">Color &amp; Size Split</string>
+    <string name="matrix_digit_heatmap">Digit Frequency (0–9)</string>
+    <string name="matrix_strategy_bench">Engine Accuracy Benchmark</string>
+    <string name="matrix_empty">No rounds recorded yet. Simulate or log rounds in Panel to populate the matrix.</string>
+
+    <string name="history_title">Round Log &amp; Lab</string>
+    <string name="action_import_sequence">Analyze Sequence</string>
+    <string name="action_clear_history">Reset</string>
+    <string name="label_timer_interval">Round Timer</string>
+    <string name="label_auto_sim">Auto-run on timer</string>
+    <string name="import_dialog_title">Batch Sequence Analyzer</string>
+    <string name="import_dialog_hint">Enter digits 0–9 (e.g. 1 4 7 0 2 5 9)</string>
+    <string name="action_analyze">Analyze</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="clear_dialog_title">Reset Simulation Data?</string>
+    <string name="clear_dialog_body">This clears all logged rounds and resets your virtual practice bankroll to 1,000 credits.</string>
+    <string name="action_confirm_reset">Reset All</string>
+    <string name="history_empty">Your round log is empty. Every simulated or logged digit appears here with hit/miss verification.</string>
+</resources>

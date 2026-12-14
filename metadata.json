@@ -1,0 +1,6 @@
+{
+  "name": "ChromaPulse",
+  "description": "Color prediction probability simulator and statistical pattern analytics panel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
